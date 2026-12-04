@@ -1,0 +1,13 @@
+unit,method,K,land_class,period,cases,above_random_p95,equal_random_p95
+RECORD,AREA,10,forest,TEST,56,49,2
+RECORD,KDE,10,forest,TEST,56,53,3
+RECORD,AREA,5,forest,TEST,56,46,4
+RECORD,AREA,20,forest,TEST,56,50,2
+RECORD,KDE,5,forest,TEST,56,52,1
+RECORD,KDE,20,forest,TEST,56,55,1
+LD,AREA,10,forest,TEST,56,49,2
+LD,KDE,10,forest,TEST,56,52,3
+LD,AREA,5,forest,TEST,56,46,6
+LD,AREA,20,forest,TEST,56,50,2
+LD,KDE,5,forest,TEST,56,50,5
+LD,KDE,20,forest,TEST,56,55,1

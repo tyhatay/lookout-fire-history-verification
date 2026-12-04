@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lookout-history-verification"
+version = "0.1.0"
+description = "Mathematical and aggregate-result verification for historical-density lookout expansion"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "threadpoolctl>=3.1"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["coverage_math", "secondary_coverage_math", "kde_weights"]

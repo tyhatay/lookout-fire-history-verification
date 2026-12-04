@@ -1,0 +1,12 @@
+{
+  "format": "production-core-copy/1",
+  "version": "0.1.0",
+  "modules_sha256": {
+    "coverage_math.py": "dc50fc8be190ad4831e2739dbefebc6e37f113c104952d2c1b91092f844fffc3",
+    "secondary_coverage_math.py": "0f89daba80b42b812dfd094abc0f7016967cc40bb4405545b5bafbbc971aaa1b",
+    "kde_weights.py": "679c6550f814c6f857df72ef15f6b34cb63d745efdc79f27b20593f3efbdf231"
+  },
+  "copy_policy": "Modules copied byte-for-byte; synthetic test classes copied without private launchers",
+  "raw_data_included": false,
+  "complete_private_GIS_orchestration_included": false
+}

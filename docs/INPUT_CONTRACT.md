@@ -1,0 +1,11 @@
+# Inputs for authorised reuse
+
+`kde_weights.density_mass` takes sorted forest row/column indices, an integer global-pixel box, metric training-point coordinates and bandwidth in metres. Supply the ENTIRE target forest before removing baseline-covered or unreachable cells. Every retained record contributes once; multiple coordinates are not silently deduplicated. The returned mixture sums to one. Context selection, record identity and temporal cutoffs are caller responsibilities.
+
+`coverage_math.pack_incidence` requires explicit binary visibility: rows are target cells or groups, columns are eligible candidates. Baseline contributions must be removed before extra-coverage optimisation. Unknown visibility must not be encoded as confirmed zero; preserve unknown flags and denominators separately in evaluation. `group_signatures` returns inverse indices and counts, so aggregation need not erase observation identities.
+
+`solve_max_coverage(patterns, weights, n_candidates, K, ...)` accepts nonnegative weights, packed row signatures and a fixed cardinality. Use cell areas for AREA and sums of whole-forest KDE mass for KDE. Independently recount the returned selected indices. Lower/upper bounds describe this fixed numerical objective, not later-record performance.
+
+`secondary_coverage_math.solve_epsilon_coverage` additionally takes residual forest-area group weights in hectares, the same-K AREA numerical upper bound, an AREA feasible reference and epsilon. Its floor is the ceiling of `(1-epsilon)*U_AREA/0.09` in integer cells. A reference not certifying the conservative floor is reported explicitly and is not proof of infeasibility. The returned sites are recounted against the integer floor. Baseline forest area must not enter these extra-area weights.
+
+Study evaluation used a fixed archived network for each independent split, training through 2018/2019/2020/2021 and testing in 2019/2020/2021/2022. The 60 km training context included records outside forest and outside the study directorates. K=10 record analysis was primary; full location–day refitting was post hoc; K=5/20 and epsilon comparisons were recorded secondary analyses after primary results were known. Neither the source record nor exact location–day unit proves unique physical ignitions. No test record may be used to choose bandwidth, weights or sites.

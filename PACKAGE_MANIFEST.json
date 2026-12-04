@@ -1,0 +1,31 @@
+{
+  "version": "0.1.0",
+  "files_sha256": {
+    ".github/workflows/verify.yml": "c34a099ad662fd4d9683cdc3bb5f97752b227860ac6ddf1e5fc785b861b8cbfb",
+    ".gitignore": "ab03a84766371b754d1e68e1fa82a8df2d2923d043f6011ec2f509e17763685d",
+    "CITATION.cff": "4c805358f9e43c52f88d5995fea5321ef50f43c40355fd8f31710ad5d113df4c",
+    "DATA_AVAILABILITY.md": "ca292a8e7ee91c12b346544c371c3a9acd3bcc6396ee82e3e263614eb2f9d1ed",
+    "LICENSE": "7718bb426b748cd20bf95c86a984a680a82831be4b24520f66ddd5279be829f6",
+    "README.md": "fe3c9f0a4319e5e3b1c4ea77c2d841874e0aa164381995eef6a3fbfdbf3a2522",
+    "data/forest_summary.csv": "3849115bb311782f6117668a37bee6feb527cb814b29bb8e5d5c2e51d113f368",
+    "data/k10_regional_comparisons.csv": "c1c7ba92748001573a01ac5ccdf0884a47a79b71d5b77ee83a825d4d132eb1f8",
+    "data/random_reference_summary.csv": "4bd4a62b0639fa4d7b7d416f52c1fb578052c0d138c9fd4ba49085c27fb09409",
+    "data/solver_quality.csv": "5e93e3c04b2978c064996e40420709f6e1faf13f29b0a1d7fbe1a25716e10ed9",
+    "data/train_test_forest_cases.csv": "48792bb3f6005beb281f8dfc729508e2f6b86a36482d919668a06d168a00b902",
+    "docs/INPUT_CONTRACT.md": "10541424c0c2d46b913632254870e98acc06533be968939c3e47b8435cc1e449",
+    "docs/VERIFICATION_SCOPE.md": "90ac0d09b45a63569b7b7246aa9d4dfa53763e67bbbdc294f96ec243f3f0010a",
+    "examples/synthetic_comparison.py": "db9fab7be6a6c497dd1269c1980a06d4030f39e4748c6505945e96c472ea575e",
+    "production_core_manifest.json": "a0bf0e83ea57498b761203729372805f84c84d257e5ee67c323b7d213b46a9f8",
+    "pyproject.toml": "1c24c06a9bad69baf2f91a41af9cfce98784e3e6abfafc165dd1c6134fce6ffc",
+    "requirements.txt": "2283f908cdd09a602a5dca7edc24c866d8e89069c4876b784b4dbde7ec9d3cdb",
+    "src/coverage_math.py": "dc50fc8be190ad4831e2739dbefebc6e37f113c104952d2c1b91092f844fffc3",
+    "src/kde_weights.py": "679c6550f814c6f857df72ef15f6b34cb63d745efdc79f27b20593f3efbdf231",
+    "src/secondary_coverage_math.py": "0f89daba80b42b812dfd094abc0f7016967cc40bb4405545b5bafbbc971aaa1b",
+    "tests/test_coverage_math.py": "718f4e82d789e32c6ad62be5346826139498c85912e095345db766112510e0c4",
+    "tests/test_kde_weights.py": "e901011a9fc66dc6667ae057322f7ef5d23e84dbc51effdbd42d0622182e7d27",
+    "tests/test_secondary_coverage_math.py": "4ac1f1e977f982d31d1e38ce04cb7f3bc8d07420c9902e5cf07d1e60f5a8cda1",
+    "verify_aggregates.py": "b87006f9013e49114803fc87ddf77bc91ce1d7e0c92103e0143cdc12ed06ab96",
+    "verify_all.py": "0e69d3d83b551832e5c064320fa005f57efa2ce2c6afa9a0dd179b282c0d54eb"
+  },
+  "raw_GIS_included": false
+}

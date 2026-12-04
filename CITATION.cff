@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript when using this verification package. No publication DOI has been assigned."
+title: "Historical fire density and lookout network expansion verification package"
+type: software
+version: 0.1.0
+date-released: 2026-12-04
+authors:
+  - family-names: Hatay
+    given-names: Taha Yasin
+license: MIT
+repository-code: "https://github.com/tyhatay/lookout-fire-history-verification"
+url: "https://github.com/tyhatay/lookout-fire-history-verification"
