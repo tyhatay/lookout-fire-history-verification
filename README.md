@@ -33,3 +33,5 @@ An end-to-end empirical rerun requires the archived elevation surface, administr
 The source GDF inventories, tower and candidate coordinates, incident identifiers, point-level outcomes and viewshed rasters are not redistributed. Included CSVs contain directorate/year/method summaries only. They support arithmetic checking, not independent validation of location accuracy, the terrain surface or physical detection performance. See `DATA_AVAILABILITY.md` and `docs/VERIFICATION_SCOPE.md`.
 
 The MIT licence covers the software and synthetic examples. It grants no rights to third-party GIS data. The public repository is [https://github.com/tyhatay/lookout-fire-history-verification](https://github.com/tyhatay/lookout-fire-history-verification). No publication DOI has been assigned. This repository accompanies the present study and is separate from the earlier lookout study.
+
+Version 0.1.2 adds [study screening and execution details](docs/STUDY_EXECUTION_DETAILS.md) supporting the concise Methods description. The mathematical code, test suites, data and reported numerical results are unchanged.
