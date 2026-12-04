@@ -27,7 +27,7 @@ result=unittest.TextTestRunner(verbosity=1).run(suite)
 print(json.dumps({'suite':sys.argv[1],'tests':result.testsRun,'passed':result.wasSuccessful()}))
 sys.exit(0 if result.wasSuccessful() else 1)
 '''
-    for name in ['test_coverage_math.py','test_kde_weights.py','test_secondary_coverage_math.py']:
+    for name in ['test_coverage_math.py','test_kde_weights.py','test_secondary_coverage_math.py','test_robustness.py']:
         process = subprocess.run([sys.executable,'-c',child,name],cwd=ROOT,capture_output=True,text=True)
         if process.returncode:
             print(process.stdout)
@@ -35,8 +35,10 @@ sys.exit(0 if result.wasSuccessful() else 1)
             raise SystemExit(process.returncode)
         suites.append(json.loads(process.stdout.strip()))
     from verify_aggregates import verify
+    from verify_robustness import verify as verify_robustness
     report = {'status':'passed', 'synthetic_tests':sum(s['tests'] for s in suites), 'isolated_suites':suites,
               'package_files_hash_checked':len(manifest['files_sha256']), 'aggregate_checks':verify(),
+              'robustness_checks':verify_robustness(),
               'real_optimisation_rerun':False, 'raw_data_included':False}
     output = ROOT / 'local_outputs'
     output.mkdir(exist_ok=True)

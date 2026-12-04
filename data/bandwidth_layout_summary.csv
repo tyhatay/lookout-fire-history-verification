@@ -1,0 +1,3 @@
+unit,bandwidth_cases,fallback_cases,selected_bandwidth_min_km,selected_bandwidth_max_km,transitions,identical_consecutive_layouts,changed_consecutive_layouts,median_replaced_sites,min_replaced_sites,max_replaced_sites,median_extra_forest_area_loss_pct
+RECORD,56,0,2.5,20.0,42,2,40,2.0,0,5,15.333994719555822
+LD,56,0,2.5,20.0,42,3,39,2.0,0,5,15.333994719555822

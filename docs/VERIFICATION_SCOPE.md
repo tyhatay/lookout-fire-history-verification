@@ -6,6 +6,8 @@ Synthetic validation is a meaningful check of equations and implementation on th
 
 The three test suites run in separate Python processes, matching their original execution. HiGHS maintains a process-global scheduler; running suites with different thread options sequentially in one interpreter can cause a solver setup failure. Process isolation avoids changing the mathematical modules or their solver settings to accommodate the test harness.
 
+Version 0.1.1 includes a fourth, six-test suite for the new aggregate diagnostic checker, bringing the total to 39 tests. `verify_robustness.py` separately recalculates the existing recurrence-subset, omit-one-directorate, paired-change and bandwidth/layout summaries. See [ROBUSTNESS_CHECKS.md](ROBUSTNESS_CHECKS.md) for their manuscript links and limits. Source-coordinate flags and actual site intersections are not reconstructed by this public checker.
+
 `verify_aggregates.py` recomputes totals, differences, percentages, signs and gain-retention medians from disclosed method/region/year summaries. It cannot independently reconstruct forest-hectare medians from unseen cell masks. Solver bounds are training-objective bounds; they are not lower bounds on test-year advantages. Remaining time-limited constrained designs are feasible examples, not certified optima or a complete Pareto frontier.
 
 Directorates and overlapping training windows are descriptive comparisons, not independent replications. Exact-coordinate recurrence checks do not establish positional accuracy. Geometric line of sight is not detection probability, reporting latency or avoided burned area.
