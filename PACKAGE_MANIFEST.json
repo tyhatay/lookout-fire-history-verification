@@ -1,6 +1,7 @@
 {
   "version": "0.1.0",
   "files_sha256": {
+    ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
     ".github/workflows/verify.yml": "c34a099ad662fd4d9683cdc3bb5f97752b227860ac6ddf1e5fc785b861b8cbfb",
     ".gitignore": "ab03a84766371b754d1e68e1fa82a8df2d2923d043f6011ec2f509e17763685d",
     "CITATION.cff": "4c805358f9e43c52f88d5995fea5321ef50f43c40355fd8f31710ad5d113df4c",
